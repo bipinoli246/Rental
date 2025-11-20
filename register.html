@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RentNow | Create Account</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">RentNow</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html#services">Solutions</a></li>
+          <li><a href="index.html#vehicles">Fleet</a></li>
+          <li><a href="index.html#experience">Why RentNow</a></li>
+          <li><a href="index.html#testimonials">Stories</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn ghost small" id="loginLink" href="login.html">Login</a>
+          <a class="btn secondary small" href="register.html">Register</a>
+        </div>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#services">Solutions</a>
+      <a href="index.html#experience">Why RentNow</a>
+      <a href="index.html#vehicles">Fleet</a>
+      <a href="index.html#testimonials">Stories</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="login.html">Login</a>
+    </div>
+  </header>
+
+  <section class="hero animate-fade" style="padding:32px 0 20px;">
+    <div class="container">
+      <p class="eyebrow">Create your RentNow profile</p>
+      <h1>Register once. Manage every ride effortlessly.</h1>
+      <p>Unlock synced bookings, faster checkout, loyalty rewards, and invoice history across devices.</p>
+    </div>
+  </section>
+
+  <section id="auth" class="animate-up">
+    <div class="container">
+      <h2>Register</h2>
+      <p class="muted">Create a profile to sync bookings, receive invoices, and unlock loyalty rewards.</p>
+      <div class="grid">
+        <div class="card">
+          <strong>Create account</strong>
+          <form id="registerForm" style="margin-top:8px; display:grid; gap:10px;">
+            <div>
+              <label for="regName">Full name</label>
+              <input id="regName" name="name" placeholder="Your name" required />
+            </div>
+            <div>
+              <label for="regEmail">Email</label>
+              <input id="regEmail" name="email" type="email" placeholder="you@example.com" required />
+            </div>
+            <div>
+              <label for="regPhone">Phone number</label>
+              <input id="regPhone" name="phone" type="tel" placeholder="+977 9800000000" required />
+            </div>
+            <div>
+              <label for="regPassword">Password</label>
+              <input id="regPassword" name="password" type="password" placeholder="Create a password" required />
+            </div>
+            <div>
+              <label for="regAddress">Address</label>
+              <textarea id="regAddress" name="address" placeholder="Street, city, zip" required></textarea>
+            </div>
+            <button class="btn" type="submit">Create account</button>
+          </form>
+          <p class="muted" style="margin-top:12px;">Already registered? <a class="accent" href="login.html">Log in here</a>.</p>
+        </div>
+      </div>
+      <div id="authStatus" class="muted" style="margin-top:8px;"></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> RentNow Rentals</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

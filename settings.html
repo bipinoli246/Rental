@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RentNow | Settings</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">RentNow</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a id="bookingsBtn" href="bookings.html">Bookings <span id="bookingsCount"></span></a></li>
+          <li><a id="settingsBtn" href="settings.html">Settings</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn ghost small" id="loginLink" href="login.html">Login</a>
+          <a class="btn secondary small" id="registerLink" href="register.html">Register</a>
+        </div>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#contact">Contact</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </header>
+
+  <section class="hero animate-fade" style="padding:32px 0 20px;">
+    <div class="container">
+      <p class="eyebrow">Brand controls</p>
+      <h1>Update RentNow’s theme, prices, and branding.</h1>
+      <p>Adjust colors and daily rates in seconds. All changes sync instantly across every public page.</p>
+    </div>
+  </section>
+
+  <section class="animate-up">
+    <div class="container">
+      <h2>Settings</h2>
+      <p class="muted">Admins can refresh branding, theme colors, and pricing from this page.</p>
+      <form id="settingsForm">
+        <div class="grid cols-2">
+          <div>
+            <label for="settingsBrand">Brand name</label>
+            <input id="settingsBrand" name="brand" placeholder="RentNow" />
+          </div>
+          <div>
+            <label for="settingsColor">Primary color</label>
+            <input id="settingsColor" name="color" type="color" value="#2563eb" />
+          </div>
+          <div>
+            <label for="priceSedan">Sedan price</label>
+            <input id="priceSedan" name="priceSedan" placeholder="Rs.19500/day" />
+          </div>
+          <div>
+            <label for="priceSuv">SUV price</label>
+            <input id="priceSuv" name="priceSuv" placeholder="Rs.20000/day" />
+          </div>
+          <div>
+            <label for="priceBike">Bike price</label>
+            <input id="priceBike" name="priceBike" placeholder="Rs.15000/day" />
+          </div>
+          <div>
+            <label for="priceScooter">Scooter price</label>
+            <input id="priceScooter" name="priceScooter" placeholder="Rs.10000/day" />
+          </div>
+        </div>
+        <div class="grid cols-2">
+          <div>
+            <label for="settingsTagline">Hero tagline</label>
+            <textarea id="settingsTagline" name="tagline" placeholder="From daily commutes to destination escapes, RentNow..."></textarea>
+          </div>
+          <div>
+            <label for="settingsCurrency">Currency label</label>
+            <input id="settingsCurrency" name="currency" placeholder="Currency: NPR (रू)" />
+          </div>
+          <div>
+            <label for="settingsPopular">Popular destinations</label>
+            <input id="settingsPopular" name="popular" placeholder="Popular: Kathmandu • Pokhara • Lalitpur" />
+          </div>
+          <div>
+            <label for="settingsSupport">Support contact</label>
+            <input id="settingsSupport" name="support" placeholder="Support: +977 980-000000" />
+          </div>
+        </div>
+        <div style="margin-top:12px; display:flex; gap:8px;">
+          <button class="btn" type="submit">Save Settings</button>
+          <button class="btn secondary" type="button" id="resetSettings">Reset</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">© <span id="year"></span> RentNow Rentals</div>
+  </footer>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

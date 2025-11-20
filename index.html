@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RentNow | Premium Rentals</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">RentNow</div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#contact">Contact</a></li>
+          <li><a id="bookingsBtn" href="bookings.html">Bookings <span id="bookingsCount"></span></a></li>
+          <li><a id="settingsBtn" href="settings.html">Settings</a></li>
+        </ul>
+        <div class="nav-cta">
+          <a class="btn ghost small" id="loginLink" href="login.html">Login</a>
+          <a class="btn secondary small" id="registerLink" href="register.html">Register</a>
+        </div>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">Menu</button>
+    </div>
+    <div class="container" style="padding-bottom:16px;">
+      <form id="searchBar" class="search-bar" onsubmit="event.preventDefault(); document.querySelector('#vehicles').scrollIntoView({behavior:'smooth'});">
+        <div class="search-field">
+          <label for="pickup">Pick-up</label>
+          <input id="pickup" name="pickup" placeholder="City, airport or neighborhood" />
+        </div>
+        <div class="search-field">
+          <label for="pickupDate">Pick-up date</label>
+          <input id="pickupDate" type="date" />
+        </div>
+        <div class="search-field">
+          <label for="dropDate">Drop-off date</label>
+          <input id="dropDate" type="date" />
+        </div>
+        <div class="search-field">
+          <label for="time">Time</label>
+          <input id="time" type="time" value="10:00" />
+        </div>
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <div class="search-meta">
+        <span id="metaCurrency">Currency: NPR (रू)</span>
+        <span id="metaPopular">Popular: Kathmandu • Pokhara • Lalitpur</span>
+        <span id="metaSupport">Support: +977 980-000000</span>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#contact">Contact</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="settings.html">Settings</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </header>
+
+  <section class="hero animate-fade">
+    <div class="container">
+      <p class="eyebrow">Trusted mobility partner across Nepal</p>
+      <h1>Business-grade car & bike rentals, delivered on time.</h1>
+      <p id="heroTagline">From daily commutes to destination escapes, RentNow combines a premium fleet, concierge logistics, and transparent pricing so you can stay focused on the journey, not the paperwork.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#vehicles">Browse fleet</a>
+        <a class="btn ghost" href="bookings.html">View bookings</a>
+        <a class="btn ghost" href="#contact">Talk to an advisor</a>
+      </div>
+      <div class="hero-metrics">
+        <div class="stat">
+          <span>1,200+</span>
+          <small>Monthly rentals fulfilled</small>
+        </div>
+        <div class="stat">
+          <span>40+</span>
+          <small>Cities & hubs served</small>
+        </div>
+        <div class="stat">
+          <span>4.9/5</span>
+          <small>Average customer rating</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="animate-up">
+    <div class="container">
+      <h2>Why RentNow</h2>
+      <p class="muted">Enterprise-level service for every rider.</p>
+      <div class="grid cols-3">
+        <div class="card icon-card">
+          <span class="badge">01</span>
+          <strong>Concierge operations</strong>
+          <p>Doorstep delivery, airport meet-and-greet, and 24/7 dispatch so every trip starts on a confident note.</p>
+        </div>
+        <div class="card icon-card">
+          <span class="badge">02</span>
+          <strong>Modern fleet</strong>
+          <p>Curated mix of sedans, SUVs, bikes, and scooters with strict maintenance cycles, full insurance, and sanitization.</p>
+        </div>
+        <div class="card icon-card">
+          <span class="badge">03</span>
+          <strong>Transparent billing</strong>
+          <p>Flat daily rates, digital contracts, and instant receipts via email or WhatsApp—no surprises when you hand back the keys.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="animate-up">
+    <div class="container">
+      <h2>Solutions</h2>
+      <p class="muted">Mix and match services to match corporate travel, tourism, or logistics needs.</p>
+      <div class="grid cols-3">
+        <div class="card service-car">
+          <strong>Chauffeur & self-drive cars</strong>
+          <p>Executive sedans, premium hatchbacks, and SUVs with optional chauffeurs, Wi‑Fi add-ons, and bottled water.</p>
+        </div>
+        <div class="card service-bike">
+          <strong>Bikes & scooters</strong>
+          <p>Daily and weekly plans for riders who need agile mobility, with helmets, GPS trackers, and maintenance support.</p>
+        </div>
+        <div class="card service-delivery">
+          <strong>Doorstep delivery</strong>
+          <p>Pickup at our hubs or have vehicles delivered to offices, hotels, and residential complexes across 40+ cities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vehicles" class="animate-up">
+    <div class="container">
+      <h2>Vehicles & Pricing</h2>
+      <p class="muted">Daily rates include insurance, sanitized interiors, and 120 free kilometers.</p>
+      <div class="grid fleet-grid">
+        <div class="card vehicle-suv">
+          <div class="media">
+            <img src="images/scorpio.jpg" alt="Mahindra Scorpio SUV">
+          </div>
+          <strong>Mahindra Scorpio</strong>
+          <ul class="simple">
+            <li>2.2L mHawk Diesel • Manual/Automatic</li>
+            <li>ABS • Dual airbags • High ground clearance</li>
+            <li><strong><span class="price-value" data-vehicle="suv">Rs.19500/day</span></strong></li>
+          </ul>
+          <a class="btn book-btn" href="bookings.html"
+             data-name="Mahindra Scorpio"
+             data-price="Rs.19500/day"
+             data-image="images/scorpio.jpg"
+             data-specs="2.2L mHawk Diesel • Manual/Automatic • ABS • Dual airbags">
+            Book Now
+          </a>
+        </div>
+        <div class="card vehicle-suv">
+          <div class="media">
+            <img src="images/creta.jpg" alt="Hyundai Creta" />
+          </div>
+          <strong>Hyundai Creta</strong>
+          <ul class="simple">
+            <li>1.5L diesel • Automatic AWD</li>
+            <li>Roof rails • Panoramic sunroof</li>
+            <li><strong><span class="price-value" data-vehicle="suv">Rs.20000/day</span></strong></li>
+          </ul>
+          <a class="btn book-btn" href="bookings.html"
+             data-name="Hyundai Creta"
+             data-price="Rs.20000/day"
+             data-image="images/creta.jpg"
+             data-specs="1.5L diesel • Automatic AWD • Panoramic sunroof">
+            Book Now
+          </a>
+        </div>
+        <div class="card vehicle-bike">
+          <div class="media">
+            <img src="images/enfield_350S.jpg" alt="Royal Enfield Classic enfield_350S" />
+          </div>
+          <strong>Royal Enfield Classic 350S</strong>
+          <ul class="simple">
+            <li>149cc • FI • Dual disc brakes</li>
+            <li>Helmet + maintenance kit included</li>
+            <li><strong><span class="price-value" data-vehicle="bike">Rs.15000/day</span></strong></li>
+          </ul>
+          <a class="btn book-btn" href="bookings.html"
+             data-name="Yamaha FZ-S"
+             data-price="Rs.15000/day"
+             data-image="images/enfield_350S.jpg"
+             data-specs="149cc • FI • Dual disc brakes">
+            Book Now
+          </a>
+        </div>
+        <div class="card vehicle-scooter">
+          <div class="media">
+            <img src="images/enfield_himalayan_450.jpg" alt="Royal Enfield Himalayan 450" />
+          </div>
+          <strong>Royal Enfield Himalayan 450</strong>
+          <ul class="simple">
+            <li>110cc • Automatic CVT</li>
+            <li>LED headlamp • USB charging dock</li>
+            <li><strong><span class="price-value" data-vehicle="scooter">Rs.10000/day</span></strong></li>
+          </ul>
+          <a class="btn book-btn" href="bookings.html"
+             data-name="Royal Enfield Himalayan 450"
+             data-price="Rs.10000/day"
+             data-image="images/enfield_himalayan_450.jpg"
+             data-specs="110cc • Automatic CVT • LED headlamp">
+            Book Now
+          </a>
+        </div>
+      </div>
+      <p class="price-note muted">Need a custom package? Share your itinerary and we will build a weekly or monthly plan.</p>
+    </div>
+  </section>
+
+  <section id="bookings" class="animate-up">
+    <div class="container">
+      <h2>My Bookings</h2>
+      <p class="muted">Every vehicle you add now lives in a dedicated dashboard with photos, specs, and actions.</p>
+      <a class="btn" href="bookings.html">Open bookings dashboard</a>
+    </div>
+  </section>
+
+  <section id="popular" class="animate-up">
+    <div class="container">
+      <h2>Popular Rental Programs</h2>
+      <div class="grid cols-3">
+        <a class="image-card" href="#vehicles">
+          <img src="images/scorpio.jpg" alt="Mahindra Scorpio" />
+          <span class="label">Mahindra Scorpio</span>
+        </a>
+        <a class="image-card" href="#vehicles">
+          <img src="images/creta.jpg" alt="Hyundai Creta" />
+          <span class="label">Hyundai Creta</span>
+        </a>
+        <a class="image-card" href="#vehicles">
+          <img src="images/enfield_350S.jpg" alt="Royal Enfield Classic 350S" />
+          <span class="label">Royal Enfield Classic 350S</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="destinations" class="animate-up">
+    <div class="container">
+      <h2>Trending Destinations</h2>
+      <div class="grid cols-3">
+        <a class="image-card" href="#vehicles">
+          <img src="https://tse3.mm.bing.net/th/id/OIP.C-J8p4hSorb9wdkK6uCHVQHaEK?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Kathmandu" />
+          <span class="label">Kathmandu</span>
+        </a>
+        <a class="image-card" href="#vehicles">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1200&auto=format&fit=crop" alt="Pokhara" />
+          <span class="label">Pokhara</span>
+        </a>
+        <a class="image-card" href="#vehicles">
+          <img src="https://tse1.mm.bing.net/th/id/OIP.eX8M_fFFiumNyCP9whz6CAHaEH?cb=thfvnext&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Lalitpur" />
+          <span class="label">Lalitpur</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="animate-up">
+    <div class="container">
+      <h2>Client Stories</h2>
+      <p class="muted">Real feedback from tour operators, HR teams, and solo travelers.</p>
+      <div class="grid cols-3">
+        <div class="card testimonial">
+          <p class="quote">“RentNow onboarded 30 employees in under a day. Vehicles arrived spotless with QR-code checklists and ready-to-go fuel cards.”</p>
+          <div class="quote-meta">
+            <strong>Anita K.</strong>
+            <span>People Ops, FinTech scale-up</span>
+          </div>
+          </div>
+        <div class="card testimonial">
+          <p class="quote">“Their SUV program gave us flexibility during festival peaks. Billing was weekly, transparent, and synced with our ERP.”</p>
+          <div class="quote-meta">
+            <strong>Prakash S.</strong>
+            <span>Logistics Head, Retail chain</span>
+          </div>
+          </div>
+        <div class="card testimonial">
+          <p class="quote">“I booked a scooter subscription while working remotely in Pokhara. Support team checked in every few days and swapped helmets without fuss.”</p>
+          <div class="quote-meta">
+            <strong>Rhea M.</strong>
+            <span>Remote marketer</span>
+          </div>
+        </div>
+        </div>
+    </div>
+  </section>
+
+  <section id="faq" class="animate-up">
+    <div class="container">
+      <h2>FAQs</h2>
+      <p class="muted">Have a different question? Drop us a line and we will get back within 30 minutes.</p>
+      <div class="faq-list">
+        <details open>
+          <summary>How fast can you confirm my booking?</summary>
+          <p>Instantly for standard cars and bikes. For premium SUVs or fleets above three vehicles, confirmations take up to 2 business hours.</p>
+        </details>
+        <details>
+          <summary>Do you require a deposit?</summary>
+          <p>All self-drive plans include a refundable security deposit. Chauffeur-driven plans and corporate contracts can be billed monthly with no deposit.</p>
+        </details>
+        <details>
+          <summary>What documents should I carry?</summary>
+          <p>For Nepali residents, bring a valid driving license or company ID. Visitors can present an international driving permit plus passport copy.</p>
+        </details>
+        <details>
+          <summary>How do maintenance or breakdowns work?</summary>
+          <p>Our roadside assistance partners cover the Kathmandu Valley, Pokhara, Chitwan, and 20+ cities. We repair on-site or dispatch a replacement vehicle.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="animate-up">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="muted">Share your travel window and we will confirm availability within 30 minutes.</p>
+      <form onsubmit="event.preventDefault(); alert('Thanks! We\'ll contact you shortly.'); this.reset();">
+        <div>
+          <label for="name">Full name</label>
+          <input id="name" name="name" placeholder="Your full name" required />
+        </div>
+        <div>
+          <label for="phone">Phone</label>
+          <input id="phone" name="phone" placeholder="+977 9000000000" required />
+        </div>
+        <div>
+          <label for="vehicle">Vehicle</label>
+          <select id="vehicle" name="vehicle">
+            <option>Executive Sedan</option>
+            <option>Family SUV</option>
+            <option>City Bike</option>
+            <option>Scooter</option>
+          </select>
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Share dates, pickup location, and any special requests."></textarea>
+        </div>
+        <button class="btn" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+  
+      <!-- About Section -->
+      <div class="footer-section">
+        <h3>RentNow Rentals</h3>
+        <p>Your trusted partner for cars, bikes & premium mobility across Nepal.</p>
+      </div>
+  
+      <!-- Contact Section -->
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <p><strong>Phone:</strong> +977 980-0000000</p>
+        <p><strong>Email:</strong> support@rentnow.com</p>
+        <p><strong>Address:</strong> Kalanki, Kathmandu, Nepal</p>
+      </div>
+  
+      <!-- Social Section -->
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://tiktok.com" target="_blank" aria-label="TikTok">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+  
+    </div>
+  
+    <div class="footer-bottom">
+      © <span id="year"></span> RentNow Rentals — All rights reserved.
+    </div>
+  </footer>
+  
+
+  <!-- Floating toggle menu -->
+  <div class="fab" id="fab">
+    <button class="fab-toggle" id="fabToggle" aria-expanded="false" aria-label="Open quick menu">☰</button>
+    <div class="fab-menu" id="fabMenu" aria-hidden="true">
+      <a href="#contact">Contact</a>
+      <a href="bookings.html">Bookings</a>
+      <a href="settings.html">Settings</a>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
